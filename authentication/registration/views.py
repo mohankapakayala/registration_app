@@ -19,3 +19,6 @@ def register(req):
 def user_logout(req):
     logout(req)
     return render(req,'registration/logout.html')
+
+def user_profile(req):
+    return render(req,'registration/profile.html')
